@@ -5,7 +5,7 @@
     <groupId>com.visualpathit</groupId>
     <artifactId>vprofile</artifactId>
     <packaging>war</packaging>
-    <version>${BUILD-NUMBER}-VPROFILE</version>
+    <version>1.0-VPROFILE</version>
     <name>Visualpathit VProfile Webapp</name>
     <url>http://maven.apache.org</url>
     <properties>
